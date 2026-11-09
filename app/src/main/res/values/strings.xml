@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">うぇかぴこ</string>
+    <string name="status_running">状態: 実行中</string>
+    <string name="status_stopped">状態: 停止中</string>
+    <string name="start">スリープ回避を開始</string>
+    <string name="stop">停止</string>
+    <string name="caution">実行中はバッテリー消費や発熱が増え、ディスプレイの点灯時間が長くなります</string>
+    <string name="notification_channel">スリープ回避</string>
+    <string name="notification_channel_description">Pico4ultraの画面を定期的に起こします</string>
+    <string name="notification_title">スリープ回避を実行中</string>
+    <string name="notification_text">停止するにはアプリを開いてください</string>
+</resources>
